@@ -1,0 +1,58 @@
+/* Import Google Font - Inter is a great modern choice */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+/* Import Tailwind base styles */
+@import "tailwindcss";
+
+/* Define a modern theme using CSS variables */
+@theme {
+  --font-sans: 'Inter', sans-serif;
+
+  /* Base */
+  --color-background: theme(colors.green.50);
+  --color-foreground: theme(colors.green.900);
+
+  /* Cards */
+  --color-card: theme(colors.white);
+  --color-card-foreground: theme(colors.green.900);
+
+  /* Popovers */
+  --color-popover: theme(colors.white);
+  --color-popover-foreground: theme(colors.green.900);
+
+  /* Primary (Orange from logo) */
+  --color-primary: theme(colors.orange.500);
+  --color-primary-foreground: theme(colors.white);
+
+  /* Secondary (Green from logo) */
+  --color-secondary: theme(colors.green.500);
+  --color-secondary-foreground: theme(colors.white);
+
+  /* Muted */
+  --color-muted: theme(colors.green.200);
+  --color-muted-foreground: theme(colors.green.700);
+
+  /* Accent (Orange as highlight) */
+  --color-accent: theme(colors.orange.400);
+  --color-accent-foreground: theme(colors.green.900);
+
+  /* Destructive */
+  --color-destructive: theme(colors.red.500);
+  --color-destructive-foreground: theme(colors.white);
+
+  /* Borders & Inputs */
+  --color-border: theme(colors.green.200);
+  --color-input: theme(colors.green.200);
+  --color-ring: theme(colors.orange.300);
+
+  --radius: 0.75rem;
+}
+
+
+
+/* Apply base styles to the body */
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
